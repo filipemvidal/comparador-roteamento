@@ -1,0 +1,99 @@
+# ==========================================
+# Dependências e Ambientes Virtuais
+# ==========================================
+node_modules/
+bower_components/
+jspm_packages/
+.pnp/
+.pnp.js
+
+# Python
+venv/
+.venv/
+env/
+.env.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Java / C / C++ / Rust / Go
+target/
+vendor/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.class
+*.jar
+*.war
+
+# ==========================================
+# Diretórios de Build e Saída Compilada
+# ==========================================
+dist/
+dist-ssr/
+build/
+out/
+.next/
+.nuxt/
+.output/
+.svelte-kit/
+.vercel/
+.netlify/
+coverage/
+.nyc_output/
+htmlcov/
+
+# ==========================================
+# Caches, Logs e Arquivos Temporários
+# ==========================================
+.cache/
+.parcel-cache/
+.vite/
+.turbo/
+.eslintcache
+.stylelintcache
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ==========================================
+# IDEs e Sistema Operacional
+# ==========================================
+.git/
+.svn/
+.hg/
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Segurança e Variáveis de Ambiente
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+secrets.*
